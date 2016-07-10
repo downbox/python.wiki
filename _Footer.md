@@ -1,1 +1,1 @@
-http://www.slideshare.net/carpedm20/django-32473577
+쉽게 쓰여진 장고 : http://www.slideshare.net/carpedm20/django-32473577
