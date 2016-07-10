@@ -1,1 +1,1 @@
-뭐지
+http://www.slideshare.net/carpedm20/django-32473577
